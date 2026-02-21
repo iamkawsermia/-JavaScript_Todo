@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+}
+.main{
+    margin: 0 auto;
+ 
+}
+.input{
+    margin-top: 20px;
+    display: flex;
+     font-size: 30px;
+     border-radius: 10px;
+}
+
+.btn{
+    margin-top: 20px;
+    background:red;
+    padding: 10px;
+    font-size: 30px;
+}
+.dlt{
+    margin-top: 20px;
+    background:rgb(228, 184, 184);
+    padding: 10px;
+    font-size: 10px;
+    border-radius: 10px;
+}
+.ubtn{
+    margin-top: 20px;
+    background:red;
+    padding: 10px;
+    font-size: 30px;
+}
